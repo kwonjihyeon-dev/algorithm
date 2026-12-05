@@ -2,23 +2,23 @@
 
 ## 📊 알고리즘 풀이 통계
 
-> 🕐 마지막 업데이트: 2026-10-20 | 총 **44문제** 풀이
+> 🕐 마지막 업데이트: 2026-12-05 | 총 **45문제** 풀이
 
 ### 🟢 프로그래머스
 
-![Total](https://img.shields.io/badge/Total-21%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-2-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-19-409eff?style=flat-square)
+![Total](https://img.shields.io/badge/Total-22%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-2-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-20-409eff?style=flat-square)
 
 🟩 **Lv.1** `██░░░░░░░░░░░░░░░░░░` **2문제**
 
-🟦 **Lv.2** `████████████████████` **19문제**
+🟦 **Lv.2** `████████████████████` **20문제**
 
 | 날짜 | 레벨 | 문제 |
 |------|------|------|
+| 2026-12-05 | 🟦 Lv.2 | 42577. 전화번호 목록 |
 | 2026-08-27 | 🟦 Lv.2 | 87946. 피로도 |
 | 2026-08-25 | 🟦 Lv.2 | 159993. 미로 탈출 |
 | 2026-08-24 | 🟦 Lv.2 | 1844. 게임 맵 최단거리 |
 | 2026-08-20 | 🟦 Lv.2 | 43165. 타겟 넘버 |
-| 2026-05-07 | 🟦 Lv.2 | 92341. 주차 요금 계산 |
 
 ### 🔵 백준
 
@@ -54,4 +54,4 @@
 
 ### 💻 사용 언어
 
-![JavaScript](https://img.shields.io/badge/JavaScript-44-informational?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-45-informational?style=flat-square)
