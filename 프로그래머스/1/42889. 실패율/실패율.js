@@ -47,5 +47,5 @@ function solution(N, stages) {
     })
     
     
-    return     result.map((item) => item.stage)
+    return result.map((item) => item.stage)
 }
