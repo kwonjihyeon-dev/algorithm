@@ -5,7 +5,7 @@ function solution(files) {
     // 1 ~ 최대 5자로 이루어진 숫자 NUMBER (0012, 12는 같음. 숫자로 변경해서 해볼까 ?)
     // MUZI01.zip과 muzi1.png 는 순서 그대로 보내야함.
     
-    files.map((file) => {
+    files.forEach((file) => {
         const items = file.split('');
         const HEAD = items.findIndex((str) => /^[0-9]+$/.test(str))
         const other = file.slice(HEAD).split('')
@@ -25,8 +25,6 @@ function solution(files) {
         if (A === B) {  
             const numA = Number(a.NUMBER)
             const numB = Number(b.NUMBER)
-            
-            if (numA === numB) return 0
             
             return numA - numB
         }
