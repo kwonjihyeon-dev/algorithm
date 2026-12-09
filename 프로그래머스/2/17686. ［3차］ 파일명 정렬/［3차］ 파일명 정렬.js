@@ -10,11 +10,8 @@ function solution(files) {
         const HEAD = items.findIndex((str) => /^[0-9]+$/.test(str))
         const other = file.slice(HEAD).split('')
         let NUMBER = other.findIndex((str) => !/^\d+$/.test(str))
-        if (NUMBER < 0) {
-            NUMBER = other.length;
-        } else if (NUMBER >= 5) {
-            NUMBER = 5
-        }
+        if (NUMBER < 0) NUMBER = other.length;
+        NUMBER = Math.min(NUMBER, 5);
         answer.push({origin: file, HEAD: file.slice(0, HEAD), NUMBER: other.slice(0, NUMBER).join('')})
     })
     
