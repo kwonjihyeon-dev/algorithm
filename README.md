@@ -2,23 +2,23 @@
 
 ## 📊 알고리즘 풀이 통계
 
-> 🕐 마지막 업데이트: 2026-12-09 | 총 **47문제** 풀이
+> 🕐 마지막 업데이트: 2026-12-09 | 총 **48문제** 풀이
 
 ### 🟢 프로그래머스
 
-![Total](https://img.shields.io/badge/Total-24%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-3-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-21-409eff?style=flat-square)
+![Total](https://img.shields.io/badge/Total-25%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-4-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-21-409eff?style=flat-square)
 
-🟩 **Lv.1** `███░░░░░░░░░░░░░░░░░` **3문제**
+🟩 **Lv.1** `████░░░░░░░░░░░░░░░░` **4문제**
 
 🟦 **Lv.2** `████████████████████` **21문제**
 
 | 날짜 | 레벨 | 문제 |
 |------|------|------|
 | 2026-12-09 | 🟩 Lv.1 | 12915. 문자열 내 마음대로 정렬하기 |
+| 2026-12-09 | 🟩 Lv.1 | 42889. 실패율 |
 | 2026-12-06 | 🟦 Lv.2 | 42587. 프로세스 |
 | 2026-12-05 | 🟦 Lv.2 | 42577. 전화번호 목록 |
 | 2026-12-05 | 🟦 Lv.2 | 42578. 의상 |
-| 2026-08-27 | 🟦 Lv.2 | 87946. 피로도 |
 
 ### 🔵 백준
 
@@ -54,4 +54,4 @@
 
 ### 💻 사용 언어
 
-![JavaScript](https://img.shields.io/badge/JavaScript-47-informational?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-48-informational?style=flat-square)
