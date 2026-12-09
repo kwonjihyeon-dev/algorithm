@@ -13,20 +13,14 @@ function solution(k, tangerine) {
         box.set(orange, ++count)
     })
     
-    const result = [];
-    
-    Array.from(box).forEach(([kinds, count]) => {
-        result.push(count)
-    })
-    
+    const result = [...box.values()]
     result.sort((a, b) => b - a)
     
-    let idx = 0;
     let count = 0
     for(let i = 0; i < result.length; i++) {
         count += result[i]
         if (count >= k) {
-            return idx = i + 1;
+            return i + 1;
         }
     }
 }
