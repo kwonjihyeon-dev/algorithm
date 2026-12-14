@@ -2,13 +2,13 @@
 
 ## 📊 알고리즘 풀이 통계
 
-> 🕐 마지막 업데이트: 2026-12-14 | 총 **53문제** 풀이
+> 🕐 마지막 업데이트: 2026-12-14 | 총 **54문제** 풀이
 
 ### 🟢 프로그래머스
 
-![Total](https://img.shields.io/badge/Total-30%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-6-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-24-409eff?style=flat-square)
+![Total](https://img.shields.io/badge/Total-31%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-7-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-24-409eff?style=flat-square)
 
-🟩 **Lv.1** `█████░░░░░░░░░░░░░░░` **6문제**
+🟩 **Lv.1** `██████░░░░░░░░░░░░░░` **7문제**
 
 🟦 **Lv.2** `████████████████████` **24문제**
 
@@ -16,9 +16,9 @@
 |------|------|------|
 | 2026-12-14 | 🟩 Lv.1 | 118666. 성격 유형 검사하기 |
 | 2026-12-14 | 🟩 Lv.1 | 178871. 달리기 경주 |
+| 2026-12-14 | 🟩 Lv.1 | 81301. 숫자 문자열과 영단어 |
 | 2026-12-14 | 🟦 Lv.2 | 64065. 튜플 |
 | 2026-12-09 | 🟩 Lv.1 | 12915. 문자열 내 마음대로 정렬하기 |
-| 2026-12-09 | 🟩 Lv.1 | 42889. 실패율 |
 
 ### 🔵 백준
 
@@ -54,4 +54,4 @@
 
 ### 💻 사용 언어
 
-![JavaScript](https://img.shields.io/badge/JavaScript-53-informational?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-54-informational?style=flat-square)
