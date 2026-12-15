@@ -2,13 +2,13 @@
 
 ## 📊 알고리즘 풀이 통계
 
-> 🕐 마지막 업데이트: 2026-12-15 | 총 **57문제** 풀이
+> 🕐 마지막 업데이트: 2026-12-15 | 총 **58문제** 풀이
 
 ### 🟢 프로그래머스
 
-![Total](https://img.shields.io/badge/Total-34%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-9-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-25-409eff?style=flat-square)
+![Total](https://img.shields.io/badge/Total-35%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-10-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-25-409eff?style=flat-square)
 
-🟩 **Lv.1** `███████░░░░░░░░░░░░░` **9문제**
+🟩 **Lv.1** `████████░░░░░░░░░░░░` **10문제**
 
 🟦 **Lv.2** `████████████████████` **25문제**
 
@@ -16,9 +16,9 @@
 |------|------|------|
 | 2026-12-15 | 🟩 Lv.1 | 133502. 햄버거 만들기 |
 | 2026-12-15 | 🟩 Lv.1 | 176963. 추억 점수 |
+| 2026-12-15 | 🟩 Lv.1 | 92334. 신고 결과 받기 |
 | 2026-12-15 | 🟦 Lv.2 | 12981. 영어 끝말잇기 |
 | 2026-12-14 | 🟩 Lv.1 | 118666. 성격 유형 검사하기 |
-| 2026-12-14 | 🟩 Lv.1 | 178871. 달리기 경주 |
 
 ### 🔵 백준
 
@@ -54,4 +54,4 @@
 
 ### 💻 사용 언어
 
-![JavaScript](https://img.shields.io/badge/JavaScript-57-informational?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-58-informational?style=flat-square)
