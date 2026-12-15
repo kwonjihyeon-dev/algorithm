@@ -2,23 +2,23 @@
 
 ## 📊 알고리즘 풀이 통계
 
-> 🕐 마지막 업데이트: 2026-12-15 | 총 **55문제** 풀이
+> 🕐 마지막 업데이트: 2026-12-15 | 총 **56문제** 풀이
 
 ### 🟢 프로그래머스
 
-![Total](https://img.shields.io/badge/Total-32%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-8-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-24-409eff?style=flat-square)
+![Total](https://img.shields.io/badge/Total-33%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-9-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-24-409eff?style=flat-square)
 
-🟩 **Lv.1** `███████░░░░░░░░░░░░░` **8문제**
+🟩 **Lv.1** `████████░░░░░░░░░░░░` **9문제**
 
 🟦 **Lv.2** `████████████████████` **24문제**
 
 | 날짜 | 레벨 | 문제 |
 |------|------|------|
 | 2026-12-15 | 🟩 Lv.1 | 133502. 햄버거 만들기 |
+| 2026-12-15 | 🟩 Lv.1 | 176963. 추억 점수 |
 | 2026-12-14 | 🟩 Lv.1 | 118666. 성격 유형 검사하기 |
 | 2026-12-14 | 🟩 Lv.1 | 178871. 달리기 경주 |
 | 2026-12-14 | 🟩 Lv.1 | 81301. 숫자 문자열과 영단어 |
-| 2026-12-14 | 🟦 Lv.2 | 64065. 튜플 |
 
 ### 🔵 백준
 
@@ -54,4 +54,4 @@
 
 ### 💻 사용 언어
 
-![JavaScript](https://img.shields.io/badge/JavaScript-55-informational?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-56-informational?style=flat-square)
