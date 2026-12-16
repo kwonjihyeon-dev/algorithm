@@ -2,23 +2,23 @@
 
 ## 📊 알고리즘 풀이 통계
 
-> 🕐 마지막 업데이트: 2026-12-16 | 총 **62문제** 풀이
+> 🕐 마지막 업데이트: 2026-12-16 | 총 **63문제** 풀이
 
 ### 🟢 프로그래머스
 
-![Total](https://img.shields.io/badge/Total-39%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-12-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-27-409eff?style=flat-square)
+![Total](https://img.shields.io/badge/Total-40%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-13-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-27-409eff?style=flat-square)
 
-🟩 **Lv.1** `█████████░░░░░░░░░░░` **12문제**
+🟩 **Lv.1** `██████████░░░░░░░░░░` **13문제**
 
 🟦 **Lv.2** `████████████████████` **27문제**
 
 | 날짜 | 레벨 | 문제 |
 |------|------|------|
 | 2026-12-16 | 🟩 Lv.1 | 150370. 개인정보 수집 유효기간 |
+| 2026-12-16 | 🟩 Lv.1 | 42576. 완주하지 못한 선수 |
 | 2026-12-16 | 🟦 Lv.2 | 12973. 짝지어 제거하기 |
 | 2026-12-15 | 🟩 Lv.1 | 133502. 햄버거 만들기 |
 | 2026-12-15 | 🟩 Lv.1 | 159994. 카드 뭉치 |
-| 2026-12-15 | 🟩 Lv.1 | 176963. 추억 점수 |
 
 ### 🔵 백준
 
@@ -54,4 +54,4 @@
 
 ### 💻 사용 언어
 
-![JavaScript](https://img.shields.io/badge/JavaScript-62-informational?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-63-informational?style=flat-square)
