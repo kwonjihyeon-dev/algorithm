@@ -1,38 +1,43 @@
 function solution(id_list, report, k) {
-    // 입력 크기, 한 단계에서 찾아봐야 하는 것(질문), 그 질문에 답하는 구조
-    // 입력크기 = 1000
+    // 동일한 유저에 대한 신고는 1회로 처리 = 중복 세지 않음
+    // k번 이상 신고된 유저는 신고자에게 메일 발송
+    // 처리 결과 메일을 받은 횟수를 배열로 리턴
     
-    // 유저가 신고한 사람 === 신고를 받은 사람. k를 넘는지 ? 넘으면 메일 전송 - 신고한 사람한테
-    // 신고를 당한 Map. = 신고 받은 사람: [신고한 사람 목록] Map;
-    // 신고 당한 Map 에서 k 이상인 거 뽑고. 뽑힌 애들 대상 신고 카운트 Map에 카운트 ++ 배열반환.
+    // id_list = 1,000
+    // report = 200,000
     
-    const answer = [];
-    const reported = new Map() // {신고 받은 Id: [신고한 id]}
-    const reports = new Map() // {유저 Id: index}
+    const users = new Map()
+    // 신고받은 유저: 신고한 유저 목록
+    // 위 Map에서 목록 길이가 k 이상인 거 뽑아.
+    // 메일을 받은 유저: count 혹은 count만 Set으로 ?
     
-    id_list.forEach((user, index) => {
-        reports.set(user, index);
-        answer[index] = 0
+    const receiveUsers = new Map();
+    
+    id_list.forEach((user) => receiveUsers.set(user, 0))
+
+    for (const str of report) {
+        const [user, reportedUser] = str.split(' ')
+        // console.log(user, reportedUser)
+        const reportedList = users.get(reportedUser) || new Set();
+        reportedList.add(user)
+        users.set(reportedUser, reportedList)
+    }
+    
+    let lists = [];
+    users.values().forEach((item) => {
+        if (item.size >= k) {
+            lists = lists.concat(Array.from(item))
+        }
     })
     
-    // 같은 사람이 여러번 - 1회로 친다.
-    report.forEach((item) => {
-        const [user, reportedUser] = item.split(' ');
-        const list = reported.get(reportedUser) || new Set();
-        list.add(user);
-        reported.set(reportedUser, list);
+    lists.forEach((user) => {
+        let count = receiveUsers.get(user);
+        count += 1
+        receiveUsers.set(user, count)
     })
     
-    Array.from(reported).forEach((item) => {
-        const [reported, list] = item;
-        if (list.size >= k) {
-            list.forEach((user) => {
-                const index = reports.get(user);
-                answer[index]++;
-            })     
-        }    
-    })
-    
-    return answer
-    
+    // console.log(lists, )
+  
+    return Array.from(receiveUsers).map(([user, count]) => count)
+  
 }
