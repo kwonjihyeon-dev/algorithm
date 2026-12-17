@@ -24,11 +24,12 @@ function solution(id_list, report, k) {
     }
     
     let lists = [];
-    users.values().forEach((item) => {
-        if (item.size >= k) {
-            lists = lists.concat(Array.from(item))
+    
+     for (const set of users.values()) {
+        if (set.size >= k) {
+            lists = lists.concat(Array.from(set))
         }
-    })
+    }
     
     lists.forEach((user) => {
         let count = receiveUsers.get(user);
