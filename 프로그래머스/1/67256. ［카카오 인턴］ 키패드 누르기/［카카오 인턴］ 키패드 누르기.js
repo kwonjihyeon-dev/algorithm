@@ -11,9 +11,9 @@ function solution(numbers, hand) {
     const result = [];
     let left = [3, 0]
     let right = [3, 2];
-    let position = ''
     
     numbers.forEach((number, index) => {
+        let position = ''
         const [row, col] = points[number]
         if (col === 1) {
             const [rowR, colR] = right 
