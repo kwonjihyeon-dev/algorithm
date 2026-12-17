@@ -38,6 +38,6 @@ function solution(id_list, report, k) {
     
     // console.log(lists, )
   
-    return Array.from(receiveUsers).map(([user, count]) => count)
+    return id_list.map((user) => receiveUsers.get(user))
   
 }
