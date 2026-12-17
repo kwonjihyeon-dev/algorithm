@@ -2,23 +2,23 @@
 
 ## 📊 알고리즘 풀이 통계
 
-> 🕐 마지막 업데이트: 2026-12-17 | 총 **66문제** 풀이
+> 🕐 마지막 업데이트: 2026-12-17 | 총 **67문제** 풀이
 
 ### 🟢 프로그래머스
 
-![Total](https://img.shields.io/badge/Total-43%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-15-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-28-409eff?style=flat-square)
+![Total](https://img.shields.io/badge/Total-44%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-15-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-29-409eff?style=flat-square)
 
-🟩 **Lv.1** `███████████░░░░░░░░░` **15문제**
+🟩 **Lv.1** `██████████░░░░░░░░░░` **15문제**
 
-🟦 **Lv.2** `████████████████████` **28문제**
+🟦 **Lv.2** `████████████████████` **29문제**
 
 | 날짜 | 레벨 | 문제 |
 |------|------|------|
 | 2026-12-17 | 🟩 Lv.1 | 142086. 가장 가까운 같은 글자 |
 | 2026-12-17 | 🟩 Lv.1 | 92334. 신고 결과 받기 |
+| 2026-12-17 | 🟦 Lv.2 | 131127. 할인 행사 |
 | 2026-12-16 | 🟩 Lv.1 | 150370. 개인정보 수집 유효기간 |
 | 2026-12-16 | 🟩 Lv.1 | 17682. ［1차］ 다트 게임 |
-| 2026-12-16 | 🟩 Lv.1 | 42576. 완주하지 못한 선수 |
 
 ### 🔵 백준
 
@@ -54,4 +54,4 @@
 
 ### 💻 사용 언어
 
-![JavaScript](https://img.shields.io/badge/JavaScript-66-informational?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-67-informational?style=flat-square)
