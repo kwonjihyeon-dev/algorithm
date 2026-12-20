@@ -2,23 +2,23 @@
 
 ## 📊 알고리즘 풀이 통계
 
-> 🕐 마지막 업데이트: 2026-12-20 | 총 **71문제** 풀이
+> 🕐 마지막 업데이트: 2026-12-20 | 총 **72문제** 풀이
 
 ### 🟢 프로그래머스
 
-![Total](https://img.shields.io/badge/Total-48%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-17-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-31-409eff?style=flat-square)
+![Total](https://img.shields.io/badge/Total-49%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-17-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-32-409eff?style=flat-square)
 
 🟩 **Lv.1** `███████████░░░░░░░░░` **17문제**
 
-🟦 **Lv.2** `████████████████████` **31문제**
+🟦 **Lv.2** `████████████████████` **32문제**
 
 | 날짜 | 레벨 | 문제 |
 |------|------|------|
 | 2026-12-20 | 🟩 Lv.1 | 172928. 공원 산책 |
 | 2026-12-20 | 🟦 Lv.2 | 131704. 택배상자 |
 | 2026-12-20 | 🟦 Lv.2 | 17680. ［1차］ 캐시 |
+| 2026-12-20 | 🟦 Lv.2 | 49994. 방문 길이 |
 | 2026-12-17 | 🟩 Lv.1 | 142086. 가장 가까운 같은 글자 |
-| 2026-12-17 | 🟩 Lv.1 | 17682. ［1차］ 다트 게임 |
 
 ### 🔵 백준
 
@@ -54,4 +54,4 @@
 
 ### 💻 사용 언어
 
-![JavaScript](https://img.shields.io/badge/JavaScript-71-informational?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-72-informational?style=flat-square)
