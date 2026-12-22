@@ -2,23 +2,23 @@
 
 ## 📊 알고리즘 풀이 통계
 
-> 🕐 마지막 업데이트: 2026-12-22 | 총 **74문제** 풀이
+> 🕐 마지막 업데이트: 2026-12-22 | 총 **75문제** 풀이
 
 ### 🟢 프로그래머스
 
-![Total](https://img.shields.io/badge/Total-51%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-19-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-32-409eff?style=flat-square)
+![Total](https://img.shields.io/badge/Total-52%20solved-brightgreen?style=flat-square) ![Lv.1](https://img.shields.io/badge/Lv.1-19-67c23a?style=flat-square) ![Lv.2](https://img.shields.io/badge/Lv.2-33-409eff?style=flat-square)
 
 🟩 **Lv.1** `████████████░░░░░░░░` **19문제**
 
-🟦 **Lv.2** `████████████████████` **32문제**
+🟦 **Lv.2** `████████████████████` **33문제**
 
 | 날짜 | 레벨 | 문제 |
 |------|------|------|
 | 2026-12-22 | 🟩 Lv.1 | 134240. 푸드 파이트 대회 |
 | 2026-12-22 | 🟩 Lv.1 | 161990. 바탕화면 정리 |
+| 2026-12-22 | 🟦 Lv.2 | 154539. 뒤에 있는 큰 수 찾기 |
 | 2026-12-20 | 🟩 Lv.1 | 172928. 공원 산책 |
 | 2026-12-20 | 🟦 Lv.2 | 131704. 택배상자 |
-| 2026-12-20 | 🟦 Lv.2 | 17680. ［1차］ 캐시 |
 
 ### 🔵 백준
 
@@ -54,4 +54,4 @@
 
 ### 💻 사용 언어
 
-![JavaScript](https://img.shields.io/badge/JavaScript-74-informational?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-75-informational?style=flat-square)
